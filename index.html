@@ -54,18 +54,15 @@
         }
 
         .logo {
-            font-family: Georgia, 'Times New Roman', serif;
-            font-size: 32px;
-            font-weight: 800;
-            color: #0b6aa2;
-            letter-spacing: -1px;
-            white-space: nowrap;
+            display: flex;
+            align-items: center;
+            flex-shrink: 0;
         }
 
-        .logo span {
-            font-size: 18px;
-            font-weight: 700;
-            font-family: 'Segoe UI', sans-serif;
+        .logo img {
+            height: 34px;
+            width: auto;
+            display: block;
         }
 
         .search-box {
@@ -951,18 +948,14 @@
         }
 
         .footer-logo {
-            font-family: Georgia, 'Times New Roman', serif;
-            font-size: 26px;
-            font-weight: 800;
-            color: #0b6aa2;
-            letter-spacing: -0.5px;
             margin-bottom: 12px;
             display: inline-block;
         }
 
-        .footer-logo span {
-            font-size: 14px;
-            font-family: 'Segoe UI', sans-serif;
+        .footer-logo img {
+            height: 30px;
+            width: auto;
+            display: block;
         }
 
         .footer-connect {
@@ -1170,16 +1163,14 @@
             }
 
             .m-logo {
-                font-family: Georgia, 'Times New Roman', serif;
-                font-size: 24px;
-                font-weight: 800;
-                color: #0b6aa2;
-                letter-spacing: -0.5px;
+                display: flex;
+                align-items: center;
             }
 
-            .m-logo span {
-                font-size: 13px;
-                font-family: 'Segoe UI', sans-serif;
+            .m-logo img {
+                height: 26px;
+                width: auto;
+                display: block;
             }
 
             .mobile-search-bar.active {
@@ -1459,7 +1450,9 @@
             </svg>
         </button>
 
-        <a href="#" class="m-logo">INVESTOR<span>.ID</span></a>
+        <a href="index.html" class="m-logo">
+            <img src="img/logo.png" alt="INVESTOR.ID">
+        </a>
 
         <button class="m-icon-btn" id="toggleMobileSearch" aria-label="Cari">
             <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
@@ -1483,7 +1476,9 @@
 
     <aside class="mobile-drawer" id="mobileDrawer" aria-hidden="true">
         <div class="drawer-header">
-            <a href="#" class="m-logo">INVESTOR<span>.ID</span></a>
+            <a href="index.html" class="m-logo">
+                <img src="img/logo.png" alt="INVESTOR.ID">
+            </a>
             <button class="drawer-close" id="closeMobileMenu" aria-label="Tutup Menu">&times;</button>
         </div>
 
@@ -1514,7 +1509,9 @@
     <!-- Top Header Desktop -->
     <header class="top-header">
         <div class="top-header-inner">
-            <a href="#" class="logo">INVESTOR<span>.ID</span></a>
+            <a href="index.html" class="logo">
+                <img src="img/logo.png" alt="INVESTOR.ID">
+            </a>
 
             <form class="search-box" onsubmit="return false;">
                 <input type="text" placeholder="Masukkan kata kunci pencarian..">
@@ -1948,7 +1945,9 @@
     <footer class="site-footer">
         <div class="footer-main">
             <div>
-                <a href="#" class="footer-logo">INVESTOR<span>.ID</span></a>
+                <a href="index.html" class="footer-logo">
+                    <img src="img/logo.png" alt="INVESTOR.ID">
+                </a>
                 <p class="footer-connect">Connect With Us</p>
                 <div class="social-row">
                     <a href="#" class="soc-icon soc-fb" aria-label="Facebook">f</a>
@@ -2023,7 +2022,7 @@
         </div>
 
         <div class="footer-bottom">
-            <p>Copyright &copy; 2026 Investor.id</p>
+            <p>Copyright &copy; 2026 Beritaindustri.com</p>
             <p>PT. Bersatu Universe Digital Indonesia</p>
         </div>
     </footer>
@@ -2101,7 +2100,7 @@
             mobileDrawer.classList.add('active');
             mobileMenuOverlay.classList.add('active');
             mobileDrawer.setAttribute('aria-hidden', 'false');
-            document.body.style.overflow = 'hidden'; // Kunci scroll halaman belakang
+            document.body.style.overflow = 'hidden';
         }
 
         function closeDrawer() {
