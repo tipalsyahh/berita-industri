@@ -1,0 +1,1238 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bitcoin (BTC) Babak Belur Tahun Ini, 2027 Jadi Titik Balik - INVESTOR.ID</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html, body {
+            overflow-x: hidden;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #f4f6f8;
+            color: #1f2937;
+        }
+
+        a {
+            text-decoration: none;
+            color: inherit;
+        }
+
+        /* Default desktop: sembunyikan elemen khusus mobile */
+        .mobile-header,
+        .mobile-search-bar,
+        .footer-mobile-links {
+            display: none;
+        }
+
+        /* ================= 1. TOP HEADER DESKTOP ================= */
+        .top-header {
+            background-color: #ffffff;
+            border-bottom: 1px solid #e5e7eb;
+        }
+
+        .top-header-inner {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 12px 16px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 20px;
+        }
+
+        .logo {
+            font-family: Georgia, 'Times New Roman', serif;
+            font-size: 32px;
+            font-weight: 800;
+            color: #0b6aa2;
+            letter-spacing: -1px;
+            white-space: nowrap;
+        }
+
+        .logo span {
+            font-size: 18px;
+            font-weight: 700;
+            font-family: 'Segoe UI', sans-serif;
+        }
+
+        .search-box {
+            display: flex;
+            flex: 1;
+            max-width: 340px;
+            border: 1px solid #d1d5db;
+            border-radius: 4px;
+            overflow: hidden;
+            height: 38px;
+        }
+
+        .search-box input {
+            flex: 1;
+            border: none;
+            outline: none;
+            padding: 0 12px;
+            font-size: 13px;
+            color: #374151;
+        }
+
+        .search-box button {
+            background-color: #0b6aa2;
+            border: none;
+            width: 42px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            cursor: pointer;
+            color: #ffffff;
+        }
+
+        .date-text {
+            font-size: 13px;
+            color: #1f2937;
+            white-space: nowrap;
+        }
+
+        .top-actions {
+            display: flex;
+            align-items: center;
+            height: 46px;
+        }
+
+        .action-item {
+            display: flex;
+            align-items: center;
+            gap: 6px;
+            padding: 0 16px;
+            height: 100%;
+            border-left: 1px solid #e5e7eb;
+            font-size: 18px;
+            font-weight: 600;
+            color: #111827;
+            white-space: nowrap;
+        }
+
+        .icon-circle {
+            width: 32px;
+            height: 32px;
+            background-color: #0b6aa2;
+            color: #ffffff;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 16px;
+            font-weight: bold;
+        }
+
+        .icon-circle.live {
+            font-size: 9px;
+            letter-spacing: 0.3px;
+            font-weight: 800;
+        }
+
+        /* ================= 2. STICKY WRAPPER ================= */
+        .sticky-nav-wrapper {
+            position: sticky;
+            top: 0;
+            z-index: 999;
+            box-shadow: 0 3px 8px rgba(0, 0, 0, 0.12);
+        }
+
+        .main-nav {
+            background-color: #0b6aa2;
+        }
+
+        .main-nav-inner {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 16px;
+            height: 48px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 24px;
+            overflow-x: auto;
+        }
+
+        .home-pill {
+            background-color: #ffffff;
+            color: #0b6aa2;
+            width: 44px;
+            height: 32px;
+            border-radius: 999px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-shrink: 0;
+        }
+
+        .nav-link {
+            color: #ffffff;
+            font-size: 13px;
+            font-weight: 600;
+            letter-spacing: 0.5px;
+            text-transform: uppercase;
+            white-space: nowrap;
+        }
+
+        .sub-nav {
+            background-color: #ffffff;
+            border-bottom: 1px solid #e5e7eb;
+        }
+
+        .sub-nav-inner {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 16px;
+            height: 42px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 28px;
+            overflow-x: auto;
+        }
+
+        .sub-item {
+            display: flex;
+            align-items: center;
+            gap: 6px;
+            font-size: 12px;
+            font-weight: 700;
+            color: #1f2937;
+            white-space: nowrap;
+        }
+
+        .badge-id {
+            background-color: #0b6aa2;
+            color: #fff;
+            width: 22px;
+            height: 22px;
+            border-radius: 50%;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 10px;
+            font-family: Georgia, serif;
+        }
+
+        .badge-b {
+            background-color: #d91c24;
+            color: #fff;
+            width: 20px;
+            height: 20px;
+            border-radius: 50%;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 11px;
+        }
+
+        .text-orange { color: #f97316; }
+        .text-blue { color: #0b6aa2; line-height: 1.05; font-size: 10px; }
+
+        /* ================= 3. CONTAINER & GRID UTAMA ================= */
+        .page-container {
+            width: 100%;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 24px 16px 48px;
+            background-color: #ffffff;
+        }
+
+        .main-content-grid {
+            display: grid;
+            grid-template-columns: 1fr 310px;
+            gap: 32px;
+            align-items: start;
+        }
+
+        /* ================= 4. DETAIL ARTIKEL ================= */
+        .article-title {
+            font-size: 32px;
+            font-weight: 800;
+            line-height: 1.25;
+            color: #111827;
+            margin-bottom: 16px;
+        }
+
+        .article-meta-bar {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            gap: 14px;
+            margin-bottom: 18px;
+        }
+
+        .author-info {
+            font-size: 13px;
+            color: #374151;
+            line-height: 1.6;
+        }
+
+        .author-info strong {
+            color: #111827;
+        }
+
+        .article-date {
+            display: flex;
+            align-items: center;
+            gap: 5px;
+            font-size: 12.5px;
+            color: #6b7280;
+        }
+
+        .share-box {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            border: 1px solid #e5e7eb;
+            border-radius: 999px;
+            padding: 6px 14px 6px 16px;
+            background-color: #ffffff;
+        }
+
+        .share-label {
+            font-size: 11.5px;
+            font-weight: 700;
+            color: #374151;
+            letter-spacing: 0.4px;
+        }
+
+        .share-icons {
+            display: flex;
+            align-items: center;
+            gap: 6px;
+        }
+
+        .share-btn {
+            width: 26px;
+            height: 26px;
+            border-radius: 50%;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            color: #ffffff;
+            font-size: 11px;
+            font-weight: 700;
+            border: none;
+            cursor: pointer;
+            transition: opacity 0.2s;
+        }
+
+        .share-btn:hover { opacity: 0.85; }
+        .s-fb { background-color: #1877f2; }
+        .s-x  { background-color: #111827; }
+        .s-wa { background-color: #25d366; }
+        .s-tg { background-color: #26a5e4; }
+        .s-cp { background-color: #6b7280; }
+
+        /* Banner Google Source */
+        .google-source-box {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 12px;
+            border: 1px solid #d1d5db;
+            border-radius: 8px;
+            padding: 12px 16px;
+            margin-bottom: 18px;
+            background-color: #ffffff;
+            transition: background-color 0.2s;
+        }
+
+        .google-source-box:hover {
+            background-color: #f9fafb;
+        }
+
+        .gs-left {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            font-size: 14px;
+            font-weight: 600;
+            color: #1f2937;
+            flex-wrap: wrap;
+        }
+
+        .gs-g {
+            font-size: 20px;
+            font-weight: 800;
+            background: conic-gradient(#4285F4 0deg 90deg, #34A853 90deg 180deg, #FBBC05 180deg 270deg, #EA4335 270deg 360deg);
+            -webkit-background-clip: text;
+            background-clip: text;
+            color: transparent;
+        }
+
+        .gs-brand {
+            font-family: Georgia, serif;
+            color: #0b6aa2;
+            font-weight: 800;
+        }
+
+        .gs-plus {
+            font-size: 22px;
+            color: #4b5563;
+            font-weight: 400;
+            line-height: 1;
+        }
+
+        /* Gambar Utama Artikel */
+        .article-figure {
+            margin-bottom: 24px;
+        }
+
+        .article-figure img {
+            width: 100%;
+            max-height: 480px;
+            object-fit: cover;
+            border-radius: 6px;
+            display: block;
+        }
+
+        .article-caption {
+            font-size: 12.5px;
+            color: #6b7280;
+            margin-top: 8px;
+            line-height: 1.4;
+        }
+
+        /* Isi Konten Berita */
+        .article-content {
+            font-size: 16.5px;
+            line-height: 1.75;
+            color: #1f2937;
+        }
+
+        .article-content p {
+            margin-bottom: 18px;
+        }
+
+        .baca-juga-box {
+            border-left: 3px solid #0b6aa2;
+            padding: 8px 0 8px 16px;
+            margin: 22px 0;
+        }
+
+        .baca-juga-label {
+            font-size: 13px;
+            color: #6b7280;
+            margin-bottom: 4px;
+        }
+
+        .baca-juga-link {
+            font-size: 16px;
+            font-weight: 700;
+            color: #0b6aa2;
+        }
+
+        .baca-juga-link:hover {
+            text-decoration: underline;
+        }
+
+        .article-editor {
+            margin: 26px 0 22px;
+            font-size: 16px;
+            color: #374151;
+        }
+
+        .article-editor strong {
+            color: #111827;
+        }
+
+        /* Tags */
+        .article-tags {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px;
+            margin-bottom: 36px;
+        }
+
+        .tag-pill {
+            background-color: #1d6b9c;
+            color: #ffffff;
+            font-size: 12.5px;
+            font-weight: 600;
+            padding: 7px 14px;
+            border-radius: 999px;
+            transition: background-color 0.2s;
+        }
+
+        .tag-pill:hover {
+            background-color: #0b517d;
+        }
+
+        /* ================= 5. BERITA TERKAIT & BERITA TERKINI ================= */
+        .section-heading {
+            font-size: 20px;
+            font-weight: 700;
+            color: #111827;
+            margin-bottom: 18px;
+            display: inline-block;
+            background: linear-gradient(90deg, #e0f2fe 0%, transparent 100%);
+            padding: 4px 12px 4px 0;
+        }
+
+        .related-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 18px;
+            margin-bottom: 36px;
+        }
+
+        .related-card {
+            display: flex;
+            flex-direction: column;
+            gap: 8px;
+        }
+
+        .related-card img {
+            width: 100%;
+            height: 128px;
+            object-fit: cover;
+            border-radius: 6px;
+            display: block;
+        }
+
+        .related-card h4 {
+            font-size: 13.5px;
+            font-weight: 600;
+            line-height: 1.4;
+            color: #1f2937;
+        }
+
+        .related-card:hover h4 {
+            color: #0b6aa2;
+        }
+
+        /* List Berita Terkini */
+        .news-item {
+            display: flex;
+            gap: 18px;
+            margin-bottom: 22px;
+            padding-bottom: 22px;
+            border-bottom: 1px solid #f1f5f9;
+        }
+
+        .news-item:last-of-type { border-bottom: none; }
+
+        .news-thumb {
+            width: 210px;
+            height: 136px;
+            flex-shrink: 0;
+            border-radius: 6px;
+            overflow: hidden;
+            background-color: #e5e7eb;
+        }
+
+        .news-thumb img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            display: block;
+        }
+
+        .news-body {
+            flex: 1;
+            display: flex;
+            flex-direction: column;
+            gap: 8px;
+        }
+
+        .news-meta {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            font-size: 12.5px;
+            color: #6b7280;
+        }
+
+        .cat-pill {
+            border: 1px solid #0b6aa2;
+            color: #0b6aa2;
+            padding: 2px 12px;
+            border-radius: 999px;
+            font-size: 11.5px;
+            font-weight: 600;
+        }
+
+        .news-title { font-size: 19px; font-weight: 600; line-height: 1.3; color: #1f2937; }
+        .news-title:hover { color: #0b6aa2; }
+        .news-desc { font-size: 13.5px; line-height: 1.5; color: #6b7280; }
+
+        /* ================= 6. SIDEBAR KANAN (Sama seperti Home) ================= */
+        .sidebar-right {
+            display: flex;
+            flex-direction: column;
+            gap: 24px;
+        }
+
+        .popular-box {
+            background-color: #0b6aa2;
+            color: #ffffff;
+            padding: 20px 18px;
+            border-radius: 2px;
+        }
+
+        .popular-header { text-align: center; font-size: 22px; font-weight: 600; margin-bottom: 16px; }
+        .popular-hero { width: 100%; height: 160px; object-fit: cover; border-radius: 6px; margin-bottom: 16px; display: block; }
+
+        .popular-item {
+            display: flex;
+            align-items: center;
+            gap: 14px;
+            padding: 14px 0;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.35);
+        }
+
+        .popular-item:last-child { border-bottom: none; padding-bottom: 4px; }
+
+        .pop-num {
+            width: 34px;
+            height: 34px;
+            background-color: #ffffff;
+            color: #4b5563;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 13px;
+            font-weight: 700;
+            flex-shrink: 0;
+        }
+
+        .pop-title { font-size: 14px; font-weight: 500; line-height: 1.38; }
+        .pop-title:hover { text-decoration: underline; }
+
+        .epaper-box {
+            background: linear-gradient(180deg, #0b6aa2 0%, #0e7bb8 55%, #f4f6f8 100%);
+            padding: 22px 18px;
+            text-align: center;
+            color: #ffffff;
+            border: 1px solid #e5e7eb;
+        }
+
+        .epaper-logo { display: flex; align-items: center; justify-content: center; gap: 8px; font-size: 20px; font-weight: 700; margin-bottom: 10px; }
+        .epaper-logo span.circle { background: #fff; color: #0b6aa2; width: 30px; height: 30px; border-radius: 50%; display: inline-flex; align-items: center; justify-content: center; font-weight: 800; }
+        .epaper-subtitle { font-size: 11px; font-weight: 700; letter-spacing: 0.4px; margin-bottom: 4px; }
+        .epaper-highlight { font-size: 13px; font-weight: 800; color: #facc15; margin-bottom: 14px; }
+        .epaper-mockup { background: #ffffff; color: #111827; padding: 12px; border-radius: 4px; box-shadow: 0 4px 10px rgba(0,0,0,0.2); margin-bottom: 16px; }
+        .epaper-mockup-title { font-family: Georgia, serif; font-size: 16px; font-weight: 900; color: #0b6aa2; border-bottom: 2px solid #0b6aa2; padding-bottom: 4px; margin-bottom: 8px; }
+        .epaper-btn { display: inline-block; background-color: #ffffff; color: #1f2937; font-size: 13px; font-weight: 700; padding: 8px 24px; border-radius: 999px; box-shadow: 0 2px 6px rgba(0,0,0,0.12); }
+
+        .editorial-header { display: flex; align-items: center; gap: 8px; font-size: 15px; font-weight: 700; color: #4b5563; letter-spacing: 0.5px; margin-bottom: 14px; }
+        .editorial-card { background-color: #f8fafc; border: 1px solid #f1f5f9; padding: 14px 16px; margin-bottom: 12px; border-radius: 4px; }
+        .editorial-title { display: block; font-size: 15px; font-weight: 600; color: #1f2937; margin-bottom: 6px; }
+        .editorial-title:hover { color: #0b6aa2; }
+        .editorial-date { font-size: 12px; color: #6b7280; }
+
+        .ad-image-card {
+            display: block;
+            width: 100%;
+            border-radius: 6px;
+            overflow: hidden;
+            border: 1px solid #e5e7eb;
+            background-color: #f9fafb;
+        }
+
+        .ad-image-card img { width: 100%; height: auto; display: block; object-fit: cover; }
+        .ad-label { font-size: 10px; color: #9ca3af; text-align: center; text-transform: uppercase; letter-spacing: 0.6px; padding: 4px 0; background-color: #f3f4f6; }
+
+        /* ================= 7. FOOTER (Sama seperti Home) ================= */
+        .site-footer {
+            background-color: #f3f4f6;
+            border-top: 1px solid #e5e7eb;
+            margin-top: 20px;
+        }
+
+        .footer-main {
+            max-width: 1100px;
+            margin: 0 auto;
+            padding: 40px 16px 32px;
+            display: grid;
+            grid-template-columns: 1.3fr 1fr 1fr 1fr;
+            gap: 28px;
+        }
+
+        .footer-logo {
+            font-family: Georgia, 'Times New Roman', serif;
+            font-size: 26px;
+            font-weight: 800;
+            color: #0b6aa2;
+            letter-spacing: -0.5px;
+            margin-bottom: 12px;
+            display: inline-block;
+        }
+
+        .footer-logo span { font-size: 14px; font-family: 'Segoe UI', sans-serif; }
+        .footer-connect { font-size: 12px; font-weight: 700; color: #111827; margin-bottom: 10px; }
+        .social-row { display: flex; gap: 8px; align-items: center; }
+
+        .soc-icon {
+            width: 28px;
+            height: 28px;
+            border-radius: 50%;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            color: #ffffff;
+            font-size: 12px;
+            font-weight: 700;
+        }
+
+        .soc-fb { background-color: #1877f2; }
+        .soc-tw { background-color: #1da1f2; }
+        .soc-ig { background: radial-gradient(circle at 30% 107%, #fdf497 0%, #fd5949 45%, #d6249f 60%, #285aeb 90%); }
+        .soc-in { background-color: #0a66c2; }
+        .soc-tg { background-color: #26a5e4; }
+
+        .footer-col h4 { font-size: 13px; font-weight: 800; color: #111827; margin-bottom: 14px; text-transform: uppercase; }
+        .footer-col ul { list-style: none; }
+        .footer-col li { margin-bottom: 8px; font-size: 13px; color: #4b5563; }
+        .footer-col a:hover { color: #0b6aa2; }
+
+        .footer-divider { max-width: 1100px; margin: 0 auto; border: none; border-top: 1px solid #0b6aa2; opacity: 0.45; }
+        .footer-network { max-width: 1100px; margin: 0 auto; padding: 28px 16px 32px; text-align: center; }
+
+        .b-universe-badge { display: inline-flex; align-items: center; font-size: 18px; font-weight: 800; margin-bottom: 22px; overflow: hidden; border-radius: 2px; }
+        .b-universe-badge .red-b { background-color: #d91c24; color: #ffffff; padding: 4px 10px; }
+        .b-universe-badge .navy-text { background-color: #1e2a5e; color: #ffffff; padding: 4px 12px; letter-spacing: 0.8px; }
+
+        .network-logos { display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 20px; font-size: 13px; font-weight: 800; color: #1f2937; }
+        .net-pill { background-color: #d91c24; color: #ffffff; padding: 2px 8px; border-radius: 2px; font-size: 11px; }
+
+        .footer-bottom { background-color: #0b6aa2; color: #ffffff; text-align: center; padding: 12px 16px; font-size: 11.5px; line-height: 1.5; }
+
+        /* ================= 8. SIDEBAR / DRAWER MOBILE ================= */
+        .mobile-menu-overlay {
+            display: none;
+            position: fixed;
+            inset: 0;
+            background-color: rgba(0, 0, 0, 0.5);
+            z-index: 1100;
+        }
+        .mobile-menu-overlay.active { display: block; }
+
+        .mobile-drawer {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 280px;
+            max-width: 82%;
+            height: 100vh;
+            background-color: #ffffff;
+            z-index: 1200;
+            transform: translateX(-100%);
+            transition: transform 0.3s ease;
+            display: flex;
+            flex-direction: column;
+            box-shadow: 2px 0 12px rgba(0, 0, 0, 0.2);
+        }
+        .mobile-drawer.active { transform: translateX(0); }
+
+        .drawer-header { display: flex; align-items: center; justify-content: space-between; padding: 14px 18px; border-bottom: 1px solid #e5e7eb; }
+        .drawer-close { background: none; border: none; font-size: 28px; line-height: 1; color: #374151; cursor: pointer; padding: 0 4px; }
+        .drawer-body { padding: 18px; overflow-y: auto; flex: 1; }
+        .drawer-section-title { font-size: 11px; font-weight: 800; color: #0b6aa2; letter-spacing: 0.6px; margin-bottom: 10px; }
+        .drawer-links { list-style: none; }
+        .drawer-links li { border-bottom: 1px solid #f1f5f9; }
+        .drawer-links a { display: block; padding: 11px 4px; font-size: 14px; font-weight: 600; color: #1f2937; }
+        .drawer-links a:hover { color: #0b6aa2; }
+
+        /* ================= 9. RESPONSIF ================= */
+        @media (max-width: 992px) {
+            .main-content-grid { grid-template-columns: 1fr; }
+            .footer-main { grid-template-columns: repeat(2, 1fr); }
+        }
+
+        @media (max-width: 768px) {
+            .top-header, .sub-nav { display: none; }
+
+            .mobile-header {
+                display: flex;
+                align-items: center;
+                justify-content: space-between;
+                padding: 10px 14px;
+                background-color: #ffffff;
+                border-bottom: 1px solid #e5e7eb;
+                position: sticky;
+                top: 0;
+                z-index: 1000;
+            }
+
+            .m-icon-btn { background: none; border: none; color: #1f2937; cursor: pointer; display: flex; align-items: center; justify-content: center; padding: 4px; }
+            .m-logo { font-family: Georgia, 'Times New Roman', serif; font-size: 24px; font-weight: 800; color: #0b6aa2; letter-spacing: -0.5px; }
+            .m-logo span { font-size: 13px; font-family: 'Segoe UI', sans-serif; }
+
+            .mobile-search-bar.active { display: block; background: #ffffff; padding: 8px 14px; border-bottom: 1px solid #e5e7eb; }
+            .mobile-search-bar form { display: flex; border: 1px solid #d1d5db; border-radius: 6px; overflow: hidden; }
+            .mobile-search-bar input { flex: 1; border: none; outline: none; padding: 8px 10px; font-size: 13px; }
+            .mobile-search-bar button { background: #0b6aa2; color: #fff; border: none; padding: 0 14px; font-size: 13px; font-weight: 600; }
+
+            .sticky-nav-wrapper { top: 49px; }
+            .main-nav-inner { justify-content: flex-start; gap: 20px; padding: 0 14px; scrollbar-width: none; }
+            .main-nav-inner::-webkit-scrollbar { display: none; }
+
+            .page-container { padding: 16px 14px 36px; }
+            .article-title { font-size: 24px; }
+            .article-content { font-size: 15.5px; }
+            .related-grid { grid-template-columns: repeat(2, 1fr); gap: 14px; }
+
+            .news-item { flex-direction: row; align-items: flex-start; gap: 12px; margin-bottom: 18px; padding-bottom: 18px; }
+            .news-thumb { width: 108px; height: 82px; border-radius: 8px; }
+            .news-title { order: 1; font-size: 15px; line-height: 1.32; display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; }
+            .news-meta { order: 2; font-size: 11px; gap: 8px; flex-wrap: wrap; }
+            .cat-pill { padding: 2px 10px; font-size: 10.5px; }
+            .news-desc { display: none; }
+
+            .footer-main { grid-template-columns: 1fr; text-align: center; padding: 28px 16px 18px; gap: 0; }
+            .footer-col, .footer-connect { display: none; }
+            .social-row { justify-content: center; border-top: 1px solid #0b6aa2; padding-top: 18px; gap: 12px; }
+            .footer-mobile-links { display: block; text-align: center; padding: 0 20px 20px; font-size: 12.5px; line-height: 1.9; color: #374151; }
+            .footer-mobile-links a { margin: 0 6px; white-space: nowrap; }
+            .footer-divider { margin: 0 16px; }
+            .network-logos { gap: 14px 18px; }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- HEADER KHUSUS MOBILE -->
+    <div class="mobile-header">
+        <button class="m-icon-btn" id="openMobileMenu" aria-label="Menu">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+                <line x1="3" y1="6" x2="21" y2="6"></line>
+                <line x1="3" y1="12" x2="21" y2="12"></line>
+                <line x1="3" y1="18" x2="21" y2="18"></line>
+            </svg>
+        </button>
+
+        <a href="index.html" class="m-logo">INVESTOR<span>.ID</span></a>
+
+        <button class="m-icon-btn" id="toggleMobileSearch" aria-label="Cari">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="11" cy="11" r="8"></circle>
+                <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+            </svg>
+        </button>
+    </div>
+
+    <div class="mobile-search-bar" id="mobileSearchBar">
+        <form onsubmit="return false;">
+            <input type="text" placeholder="Masukkan kata kunci pencarian..">
+            <button type="submit">Cari</button>
+        </form>
+    </div>
+
+    <!-- SIDEBAR MENU MOBILE -->
+    <div class="mobile-menu-overlay" id="mobileMenuOverlay"></div>
+    <aside class="mobile-drawer" id="mobileDrawer" aria-hidden="true">
+        <div class="drawer-header">
+            <a href="index.html" class="m-logo">INVESTOR<span>.ID</span></a>
+            <button class="drawer-close" id="closeMobileMenu" aria-label="Tutup Menu">&times;</button>
+        </div>
+        <div class="drawer-body">
+            <div class="drawer-section-title">KATEGORI</div>
+            <ul class="drawer-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="#">Market</a></li>
+                <li><a href="#">Finance</a></li>
+                <li><a href="#">Business</a></li>
+                <li><a href="#">Macroeconomy</a></li>
+                <li><a href="#">Investory</a></li>
+                <li><a href="#">Money Lab</a></li>
+                <li><a href="#">National</a></li>
+                <li><a href="#">International</a></li>
+            </ul>
+            <div class="drawer-section-title" style="margin-top: 20px;">LAYANAN &amp; JARINGAN</div>
+            <ul class="drawer-links">
+                <li><a href="#">e-Paper</a></li>
+                <li><a href="#">LIVE TV</a></li>
+                <li><a href="#">Premium Content</a></li>
+                <li><a href="#">Index Berita</a></li>
+            </ul>
+        </div>
+    </aside>
+
+    <!-- HEADER DESKTOP -->
+    <header class="top-header">
+        <div class="top-header-inner">
+            <a href="index.html" class="logo">INVESTOR<span>.ID</span></a>
+            <form class="search-box" onsubmit="return false;">
+                <input type="text" placeholder="Masukkan kata kunci pencarian..">
+                <button type="submit" aria-label="Cari">
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                        <circle cx="11" cy="11" r="8"></circle>
+                        <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+                    </svg>
+                </button>
+            </form>
+            <div class="date-text">Rabu, 23 Desember 2026</div>
+            <div class="top-actions">
+                <a href="#" class="action-item"><span class="icon-circle">e</span><span>Paper</span></a>
+                <a href="#" class="action-item"><span class="icon-circle live">LIVE</span></a>
+                <a href="#" class="action-item">
+                    <span class="icon-circle">
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor">
+                            <path d="M16 11c1.66 0 2.99-1.34 2.99-3S17.66 5 16 5s-3 1.34-3 3 1.34 3 3 3zm-8 0c1.66 0 2.99-1.34 2.99-3S9.66 5 8 5 5 6.34 5 8s1.34 3 3 3zm0 2c-2.33 0-7 1.17-7 3.5V19h14v-2.5c0-2.33-4.67-3.5-7-3.5zm8 0c-.29 0-.62.02-.97.05 1.16.84 1.97 1.97 1.97 3.45V19h6v-2.5c0-2.33-4.67-3.5-7-3.5z"/>
+                        </svg>
+                    </span>
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- STICKY NAV -->
+    <div class="sticky-nav-wrapper">
+        <nav class="main-nav">
+            <div class="main-nav-inner">
+                <a href="index.html" class="home-pill" aria-label="Home">
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M10 20v-6h4v6h5v-8h3L12 3 2 12h3v8z"/></svg>
+                </a>
+                <a href="#" class="nav-link">MARKET</a>
+                <a href="#" class="nav-link">FINANCE</a>
+                <a href="#" class="nav-link">BUSINESS</a>
+                <a href="#" class="nav-link">MACROECONOMY</a>
+                <a href="#" class="nav-link">INVESTORY</a>
+                <a href="#" class="nav-link">MONEY LAB</a>
+                <a href="#" class="nav-link">NATIONAL</a>
+                <a href="#" class="nav-link">INTERNATIONAL</a>
+            </div>
+        </nav>
+        <div class="sub-nav">
+            <div class="sub-nav-inner">
+                <a href="#" class="sub-item"><span class="badge-id">ID</span><span class="text-blue">PREMIUM<br>CONTENT</span></a>
+                <a href="#" class="sub-item"><span>JAKARTA<span class="text-orange">GLOBE.ID</span></span></a>
+                <a href="#" class="sub-item"><span class="badge-b">B</span><span>NETWORK</span></a>
+                <a href="#" class="sub-item text-blue">INVESTOR DAILY<br>SUMMIT</a>
+                <a href="#" class="sub-item">energi mineral festival</a>
+                <a href="#" class="sub-item">Desa Sejahtera Astra</a>
+                <a href="#" class="sub-item">INDEX</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- KONTEN UTAMA DETAIL BERITA -->
+    <main class="page-container">
+        <div class="main-content-grid">
+
+            <!-- KOLOM KIRI: ARTIKEL -->
+            <div class="article-column">
+                <article>
+                    <h1 class="article-title">Bitcoin (BTC) Babak Belur Tahun Ini, 2027 Jadi Titik Balik</h1>
+
+                    <div class="article-meta-bar">
+                        <div class="author-info">
+                            <div>Penulis : <strong>Indah Handayani</strong></div>
+                            <div class="article-date">
+                                <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg>
+                                <span>23 Des 2026 | 14:26 WIB</span>
+                            </div>
+                        </div>
+
+                        <div class="share-box">
+                            <span class="share-label">BAGIKAN</span>
+                            <div class="share-icons">
+                                <a href="#" class="share-btn s-fb" aria-label="Facebook">f</a>
+                                <a href="#" class="share-btn s-x" aria-label="X">X</a>
+                                <a href="#" class="share-btn s-wa" aria-label="WhatsApp">WA</a>
+                                <a href="#" class="share-btn s-tg" aria-label="Telegram">TG</a>
+                                <button type="button" class="share-btn s-cp" id="copyLinkBtn" title="Salin Link" aria-label="Salin Link">&#128279;</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <a href="#" class="google-source-box">
+                        <div class="gs-left">
+                            <span class="gs-g">G</span>
+                            <span>Tambahkan</span>
+                            <span class="gs-brand">INVESTOR<span style="font-size:10px; font-family:'Segoe UI', sans-serif;">.ID</span></span>
+                            <span>sebagai sumber berita pilihan di Google</span>
+                        </div>
+                        <span class="gs-plus">+</span>
+                    </a>
+
+                    <figure class="article-figure">
+                        <img src="https://images.unsplash.com/photo-1518546305927-5a555bb7020d?auto=format&fit=crop&w=1000&q=80" alt="Ilustrasi harga Bitcoin (BTC)">
+                        <figcaption class="article-caption">Ilustrasi harga Bitcoin (BTC)</figcaption>
+                    </figure>
+
+                    <div class="article-content">
+                        <p><strong>JAKARTA, investor.id</strong> – Bitcoin (BTC) berpeluang memasuki fase pemulihan pada 2027 setelah tertekan sepanjang tahun ini. Namun, kebangkitan aset kripto terbesar tersebut masih bergantung pada arah suku bunga The Fed, arus dana institusional, dan perkembangan teknologi keamanan pasca-kuantum.</p>
+
+                        <p>Financial Expert Ajaib Sekuritas Panji Yudha mengatakan, tahun menjelang halving secara historis kerap menjadi periode positif bagi Bitcoin. Pola tersebut membuka peluang pemulihan pada 2027, sebelum halving berikutnya yang diperkirakan berlangsung pada April 2028.</p>
+
+                        <div class="baca-juga-box">
+                            <div class="baca-juga-label">Baca Juga:</div>
+                            <a href="#" class="baca-juga-link">Skenario Besar Bitcoin 2027</a>
+                        </div>
+
+                        <p>Berdasarkan catatan historis, Bitcoin naik 34% pada 2015, 92% pada 2019, dan 155% pada 2023. Meski demikian, siklus empat tahunan tidak selalu konsisten. Puncak harga pada siklus terakhir terjadi lebih awal, yakni Oktober 2025 di sekitar US$ 126.000.</p>
+
+                        <p>“2025 juga menjadi tahun pertama setelah halving yang berakhir dengan penurunan,” tulis Panji dalam risetnya, Rabu (23/12/2026).</p>
+                    </div>
+
+                    <div class="article-editor">Editor: <strong>Indah Handayani</strong></div>
+
+                    <div class="article-tags">
+                        <a href="#" class="tag-pill">#Harga Bitcoin</a>
+                        <a href="#" class="tag-pill">#bitcoin</a>
+                        <a href="#" class="tag-pill">#BTC</a>
+                        <a href="#" class="tag-pill">#prediksi bitcoin 2027</a>
+                        <a href="#" class="tag-pill">#prospek Bitcoin</a>
+                        <a href="#" class="tag-pill">#Halving bitcoin</a>
+                    </div>
+                </article>
+
+                <!-- BERITA TERKAIT -->
+                <section>
+                    <h2 class="section-heading">Berita Terkait</h2>
+                    <div class="related-grid">
+                        <a href="#" class="related-card">
+                            <img src="https://images.unsplash.com/photo-1556761175-5973dc0f32e7?auto=format&fit=crop&w=400&q=80" alt="Skenario Bitcoin">
+                            <h4>Skenario Besar Bitcoin 2027</h4>
+                        </a>
+                        <a href="#" class="related-card">
+                            <img src="https://images.unsplash.com/photo-1621761191319-c6fb62004040?auto=format&fit=crop&w=400&q=80" alt="Bitcoin Melonjak">
+                            <h4>Harga Bitcoin (BTC) Melonjak 5% Lebih, Riset AI Anthropic...</h4>
+                        </a>
+                        <a href="#" class="related-card">
+                            <img src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=400&q=80" alt="Situasi Kripto">
+                            <h4>Indodax Ungkap Situasi Kripto di Akhir Tahun hingga Isu...</h4>
+                        </a>
+                        <a href="#" class="related-card">
+                            <img src="https://images.unsplash.com/photo-1605792657660-596af9009e82?auto=format&fit=crop&w=400&q=80" alt="Bitcoin Ambrol">
+                            <h4>Harga Bitcoin (BTC) Ambrol Lagi, Pasar Cermati Ancama...</h4>
+                        </a>
+                        <a href="#" class="related-card">
+                            <img src="https://images.unsplash.com/photo-1622630998477-20aa696ecb05?auto=format&fit=crop&w=400&q=80" alt="Bitcoin Rontok">
+                            <h4>Harga Bitcoin (BTC) Rontok, Sinyal Ketakutan Investor...</h4>
+                        </a>
+                    </div>
+                </section>
+
+                <!-- BERITA TERKINI -->
+                <section>
+                    <h2 class="section-heading">Berita Terkini</h2>
+
+                    <article class="news-item">
+                        <div class="news-thumb">
+                            <img src="https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?auto=format&fit=crop&w=500&q=80" alt="Prospek SBN">
+                        </div>
+                        <div class="news-body">
+                            <div class="news-meta"><span class="cat-pill">Market</span><span>4 menit yang lalu</span></div>
+                            <a href="#" class="news-title">Prospek SBN 2027 di Bayangi Suku Bunga Tinggi</a>
+                            <p class="news-desc">Mirae Asset Sekuritas Indonesia memperkirakan pasar Surat Berharga Negara (SBN) masih akan menghadapi volatilitas sepanjan...</p>
+                        </div>
+                    </article>
+
+                    <article class="news-item">
+                        <div class="news-thumb">
+                            <img src="https://images.unsplash.com/photo-1585829365295-ab7cd400c167?auto=format&fit=crop&w=500&q=80" alt="Menkeu Suahasil">
+                        </div>
+                        <div class="news-body">
+                            <div class="news-meta"><span class="cat-pill">National</span><span>15 menit yang lalu</span></div>
+                            <a href="#" class="news-title">Menkeu Suahasil Buka Peluang Baju Bekas Impor Ilegal Jadi Bahan Bakar PLTU</a>
+                            <p class="news-desc">Menkeu Suahasil Nazara membuka peluang pemanfaatan baju bekas impor ilegal sitaan Bea Cukai sebagai bahan bakar alternatif di PLTU.</p>
+                        </div>
+                    </article>
+
+                    <article class="news-item">
+                        <div class="news-thumb">
+                            <img src="https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=500&q=80" alt="Vasaruna Bromo">
+                        </div>
+                        <div class="news-body">
+                            <div class="news-meta"><span class="cat-pill">Market</span><span>20 menit yang lalu</span></div>
+                            <a href="#" class="news-title">Percepat Ekspansi, RISE Kembangkan VASARUNA Bromo</a>
+                            <p class="news-desc">Perseroan terus memperluas portofolio properti wisata di kawasan strategis guna menangkap potensi pertumbuhan pariwisata.</p>
+                        </div>
+                    </article>
+                </section>
+            </div>
+
+            <!-- KOLOM KANAN: SIDEBAR (Sama seperti Home) -->
+            <aside class="sidebar-right">
+                <div class="popular-box">
+                    <h3 class="popular-header">Terpopuler</h3>
+                    <img class="popular-hero" src="https://images.unsplash.com/photo-1507679799987-c73779587ccf?auto=format&fit=crop&w=500&q=80" alt="Terpopuler">
+
+                    <div class="popular-item"><span class="pop-num">1</span><a href="#" class="pop-title">Perusahaan Tommy Soeharto Cabut dari Bursa</a></div>
+                    <div class="popular-item"><span class="pop-num">2</span><a href="#" class="pop-title">Mencuat Toko Elektronik Tomy Winata</a></div>
+                    <div class="popular-item"><span class="pop-num">3</span><a href="#" class="pop-title">Harga Emas di Luar Kendali</a></div>
+                    <div class="popular-item"><span class="pop-num">4</span><a href="#" class="pop-title">Teka-teki Haji Isam di Aksi Besar Korporasi</a></div>
+                    <div class="popular-item"><span class="pop-num">5</span><a href="#" class="pop-title">PBV 0,2 dan PE 5, Yield Dividen Interimnya 10%</a></div>
+                </div>
+
+                <div class="epaper-box">
+                    <div class="epaper-logo"><span class="circle">e</span><span>Paper</span></div>
+                    <p class="epaper-subtitle">DAPATKAN KEMUDAHAN AKSES E-PAPER</p>
+                    <p class="epaper-highlight">SECARA GRATIS</p>
+                    <div class="epaper-mockup">
+                        <div class="epaper-mockup-title">INVESTOR DAILY</div>
+                        <img src="https://images.unsplash.com/photo-1585829365295-ab7cd400c167?auto=format&fit=crop&w=400&q=80" alt="E-Paper" style="width:100%; height:140px; object-fit:cover; border-radius:2px;">
+                    </div>
+                    <a href="#" class="epaper-btn">Baca Sekarang</a>
+                </div>
+
+                <div>
+                    <div class="editorial-header">
+                        <span style="color:#0b6aa2; font-size:18px;">&#9998;</span>
+                        <span>EDITORIAL</span>
+                    </div>
+                    <div class="editorial-card">
+                        <a href="#" class="editorial-title">Konsekuensi Berutang</a>
+                        <span class="editorial-date">3 Des 2026 | 05:15 WIB</span>
+                    </div>
+                    <div class="editorial-card">
+                        <a href="#" class="editorial-title">Melampaui Intervensi Moneter</a>
+                        <span class="editorial-date">1 Des 2026 | 14:39 WIB</span>
+                    </div>
+                    <div class="editorial-card">
+                        <a href="#" class="editorial-title">Upah dan Daya Saing Berkelanjutan</a>
+                        <span class="editorial-date">18 Nov 2026 | 10:31 WIB</span>
+                    </div>
+                </div>
+
+                <a href="#" class="ad-image-card" aria-label="Iklan Banner">
+                    <div class="ad-label">Advertisement</div>
+                    <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=600&q=80" alt="Banner Iklan Kanan">
+                </a>
+            </aside>
+        </div>
+    </main>
+
+    <!-- FOOTER (Sama seperti Home) -->
+    <footer class="site-footer">
+        <div class="footer-main">
+            <div>
+                <a href="index.html" class="footer-logo">INVESTOR<span>.ID</span></a>
+                <p class="footer-connect">Connect With Us</p>
+                <div class="social-row">
+                    <a href="#" class="soc-icon soc-fb" aria-label="Facebook">f</a>
+                    <a href="#" class="soc-icon soc-tw" aria-label="Twitter">t</a>
+                    <a href="#" class="soc-icon soc-ig" aria-label="Instagram">ig</a>
+                    <a href="#" class="soc-icon soc-in" aria-label="LinkedIn">in</a>
+                    <a href="#" class="soc-icon soc-tg" aria-label="Telegram">tg</a>
+                </div>
+            </div>
+
+            <div class="footer-col">
+                <h4>Kategori</h4>
+                <ul>
+                    <li><a href="#">Market</a></li>
+                    <li><a href="#">Finance</a></li>
+                    <li><a href="#">Business</a></li>
+                    <li><a href="#">Macroeconomy</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-col">
+                <h4 style="visibility:hidden;">Kategori 2</h4>
+                <ul>
+                    <li><a href="#">Investory</a></li>
+                    <li><a href="#">Money Lab</a></li>
+                    <li><a href="#">National</a></li>
+                    <li><a href="#">International</a></li>
+                    <li><a href="#">Index</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-col">
+                <h4>Informasi</h4>
+                <ul>
+                    <li><a href="#">Tentang Kami</a></li>
+                    <li><a href="#">Karir</a></li>
+                    <li><a href="#">Privasi</a></li>
+                    <li><a href="#">Visi Misi</a></li>
+                    <li><a href="#">Pedoman Media</a></li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="footer-mobile-links">
+            <a href="#">Tentang Kami</a> |
+            <a href="#">Karir</a> |
+            <a href="#">Privasi</a> |
+            <a href="#">Visi Misi</a> |
+            <a href="#">Pedoman Media</a>
+        </div>
+
+        <hr class="footer-divider">
+
+        <div class="footer-network">
+            <div class="b-universe-badge">
+                <span class="red-b">B</span>
+                <span class="navy-text">UNIVERSE</span>
+            </div>
+            <div class="network-logos">
+                <span style="color:#d91c24;">B<span style="color:#1e2a5e;">TV</span></span>
+                <span class="net-pill">BERITA SATU</span>
+                <span class="net-pill">BERITA SATU <span style="background:#fff; color:#d91c24; padding:0 3px; border-radius:2px;">.COM</span></span>
+                <span style="color:#0b6aa2; font-family:Georgia, serif;">INVESTOR<span style="font-size:10px; font-family:'Segoe UI', sans-serif;">.ID</span></span>
+                <span style="color:#f59e0b; font-family:Georgia, serif;">INVESTOR</span>
+                <span style="color:#0b6aa2; font-family:Georgia, serif;">INVESTOR DAILY</span>
+                <span>JAKARTA<span style="color:#f97316;">GLOBE.ID</span></span>
+                <span><span style="color:#d91c24;">DATA</span>SATU.COM</span>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <p>Copyright &copy; 2026 Investor.id</p>
+            <p>PT. Bersatu Universe Digital Indonesia</p>
+        </div>
+    </footer>
+
+    <!-- SCRIPT MOBILE DRAWER, SEARCH & COPY LINK -->
+    <script>
+        const toggleSearchBtn = document.getElementById('toggleMobileSearch');
+        const mobileSearchBar = document.getElementById('mobileSearchBar');
+        if (toggleSearchBtn && mobileSearchBar) {
+            toggleSearchBtn.addEventListener('click', () => {
+                mobileSearchBar.classList.toggle('active');
+            });
+        }
+
+        const openMenuBtn = document.getElementById('openMobileMenu');
+        const closeMenuBtn = document.getElementById('closeMobileMenu');
+        const mobileDrawer = document.getElementById('mobileDrawer');
+        const mobileMenuOverlay = document.getElementById('mobileMenuOverlay');
+
+        function openDrawer() {
+            mobileDrawer.classList.add('active');
+            mobileMenuOverlay.classList.add('active');
+            mobileDrawer.setAttribute('aria-hidden', 'false');
+            document.body.style.overflow = 'hidden';
+        }
+
+        function closeDrawer() {
+            mobileDrawer.classList.remove('active');
+            mobileMenuOverlay.classList.remove('active');
+            mobileDrawer.setAttribute('aria-hidden', 'true');
+            document.body.style.overflow = '';
+        }
+
+        if (openMenuBtn) openMenuBtn.addEventListener('click', openDrawer);
+        if (closeMenuBtn) closeMenuBtn.addEventListener('click', closeDrawer);
+        if (mobileMenuOverlay) mobileMenuOverlay.addEventListener('click', closeDrawer);
+
+        // Tombol Salin Link
+        const copyLinkBtn = document.getElementById('copyLinkBtn');
+        if (copyLinkBtn) {
+            copyLinkBtn.addEventListener('click', () => {
+                navigator.clipboard.writeText(window.location.href).then(() => {
+                    alert('Link berita berhasil disalin!');
+                });
+            });
+        }
+    </script>
+
+</body>
+</html>
